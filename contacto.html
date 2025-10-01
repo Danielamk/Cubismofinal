@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cubismo | Contacto</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body class="contact-page">
+
+  <!-- Use same header/landing-menu as Home -->
+  <nav class="landing-menu" aria-label="Principal">
+    <a href="index.html">Home</a>
+    <a href="raices.html">Introducción</a>
+    <a href="artistas.html">Artistas</a>
+    <a href="galeria.html">Obras</a>
+     
+    <a class="active" href="contacto.html">Contacto</a>
+  </nav>
+
+  <!-- Contact section -->
+  <section class="contact-hero">
+    <div class="contact-inner container">
+      <div class="contact-left">
+        <div class="contact-pills">
+          <button class="pill pill-active"><span class="pill-dot"></span>Más información sobre las obras</button>
+          <button class="pill"><span class="pill-dot pill-dot--ghost"></span>Colaboraciones y consultas</button>
+        </div>
+
+        <div class="contact-data">
+          <p class="small">Para más información sobre las obras o colaboraciones, contáctanos y estaremos encantados de responderte.</p>
+        </div>
+      </div>
+
+      <div class="contact-right">
+        <div class="watermark">CONTACT</div>
+        <form class="contact-panel" action="#" method="POST" novalidate>
+          <div class="row-2">
+            <label class="field">
+              <input type="text" name="name" placeholder="Nombre / Empresa" required />
+            </label>
+            <label class="field">
+              <input type="text" name="email" placeholder="Correo / Teléfono" required />
+            </label>
+          </div>
+          <label class="field">
+            <textarea name="message" rows="5" placeholder="Mensaje" required></textarea>
+          </label>
+
+          <button class="send-btn" type="submit"><span class="send-dot"></span>Enviar</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Cubismo. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

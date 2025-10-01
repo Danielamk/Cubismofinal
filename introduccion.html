@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cubismo | Introducción</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* Hero específico para introducción */
+    .intro-hero {
+      height: 100vh;
+      width: 100vw;
+      display: grid;
+      place-items: center;
+      position: relative;
+      overflow: hidden;
+      margin: 0;
+    }
+    .intro-hero__bg {
+      position: absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block;
+      z-index:0;
+    }
+    .intro-hero__overlay { position:absolute; inset:0; background: rgba(0,0,0,0.45); z-index:1; }
+    .intro-hero__content { position:relative; z-index:2; text-align:center; color:#fff; padding: 0 20px; }
+    .intro-hero__content h1 { font-size: clamp(28px, 4.6vw, 56px); margin:0 0 18px; font-family: 'Source Serif 4', serif; font-weight:600; }
+    .intro-hero__cta { display:inline-block; background:#ffe14a; color:#111; padding:12px 20px; border-radius:10px; text-decoration:none; font-weight:700; }
+    @media (max-width:900px){ .intro-hero__content h1{ font-size:28px } }
+  </style>
+</head>
+<body class="theme-light introduccion-page">
+
+  <nav class="landing-menu">
+    <a href="index.html">Home</a>
+    <a class="active" href="raices.html">Introducción</a>
+    <a href="artistas.html">Artistas</a>
+    <a href="galeria.html">Obras</a>
+    <a href="contacto.html">Contacto</a>
+  </nav>
+
+  <style>
+    /* Header transparente sobre hero */
+    .landing-menu { position: absolute; top: 18px; left: 0; right: 0; z-index: 3; background: transparent; }
+    .landing-menu a { color: #fff !important; }
+    @media (max-width:900px){ .landing-menu { position: relative; background: none; } .landing-menu a{ color: #181818 !important } }
+  </style>
+
+  <!-- Hero full-bleed (introducción) -->
+  <section class="intro-hero">
+    <img class="intro-hero__bg" src="https://i.pinimg.com/736x/b2/8f/66/b28f6613529d8de08e3ed852c9f3761d.jpg" alt="Fondo introduccion">
+    <div class="intro-hero__overlay"></div>
+    <div class="intro-hero__content">
+      <h1>Si te quieres sumergir en el mundo del cubismo estás en el lugar correcto</h1>
+  <a class="intro-hero__cta" href="#intro-content">Leer historia</a>
+    </div>
+  </section>
+
+  <!-- Contenido principal -->
+  <main class="container">
+    <section class="section">
+      <h1 style="text-align:center; font-family: 'Russo One', sans-serif; letter-spacing:.06em;">INTRODUCCIÓN</h1>
+      <div id="intro-content">
+        <section class="intro-section container">
+          <h2>Introducción al Cubismo</h2>
+          <p>El Cubismo fue una de las vanguardias más influyentes del siglo XX. Surgió en París en 1907, impulsado por Pablo Picasso y Georges Braque, como una reacción contra la pintura tradicional basada en la perspectiva renacentista y el realismo. Su obra fundacional es <em>Les Demoiselles d’Avignon</em> de Picasso, que rompió radicalmente con la representación naturalista.</p>
+
+          <h3>Fases principales</h3>
+          <ul>
+            <li><strong>Cubismo Analítico (1907–1912):</strong> caracterizado por la descomposición de los objetos en figuras geométricas, tonos sobrios y la superposición de múltiples perspectivas en una misma imagen.</li>
+            <li><strong>Cubismo Sintético (1912–1917):</strong> más colorido, con composiciones más claras y el uso del collage, integrando materiales como papel, tela o madera en las obras.</li>
+          </ul>
+
+          <p>Entre sus principales representantes se encuentran <strong>Pablo Picasso</strong>, <strong>Georges Braque</strong> y <strong>Juan Gris</strong>, cada uno aportando estilos que dieron riqueza y profundidad al movimiento.</p>
+
+          <h3>🌍 Impacto del Cubismo en la actualidad</h3>
+          <ul>
+            <li><strong>Arte contemporáneo:</strong> abrió el camino hacia la abstracción y movimientos como el futurismo, el constructivismo y el expresionismo.</li>
+            <li><strong>Arquitectura y diseño gráfico:</strong> la geometrización y el juego de perspectivas se reflejan en logotipos, tipografías modernas y diseños minimalistas.</li>
+            <li><strong>Publicidad y moda:</strong> el collage, las formas geométricas y la fragmentación visual siguen siendo recursos actuales en campañas y colecciones.</li>
+            <li><strong>Pensamiento visual:</strong> nos enseñó a aceptar que la realidad puede representarse desde múltiples ángulos, algo que conecta con la sociedad contemporánea, diversa y en constante transformación.</li>
+          </ul>
+
+          <p>En resumen, el cubismo cambió la forma en que entendemos el arte y dejó una huella duradera en la cultura visual de nuestra época.</p>
+
+          <h3>🔗 Links con información sobre el Cubismo</h3>
+          <ul>
+            <li><a href="https://www.museoreinasofia.es/coleccion/obra/cubismo" target="_blank">Museo Reina Sofía – Cubismo</a></li>
+            <li><a href="https://www.artehistoria.com/contexto/cubismo" target="_blank">ArteHistoria – Cubismo</a></li>
+            <li><a href="https://www.theartstory.org/movement/cubism/" target="_blank">The Art Story – Cubism (en inglés)</a></li>
+            <li><a href="https://es.khanacademy.org/humanities/art-1010/early-abstraction/cubism/a/cubism-an-introduction" target="_blank">Khan Academy – Introducción al Cubismo</a></li>
+          </ul>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Cubismo. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
